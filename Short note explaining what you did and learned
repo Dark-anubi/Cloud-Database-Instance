@@ -1,0 +1,5 @@
+- Provisioning: You created a MySQL instance using Amazon RDS, choosing region, tier, and credentials.
+- Access Setup: You enabled public access, added your IP to the security group, and noted the endpoint.
+- Connection: You connected using MySQL Workbench.
+- SQL Basics: You created a database and table using SQL commands.
+- Data Handling: You inserted and queried data from your cloud-hosted table.
